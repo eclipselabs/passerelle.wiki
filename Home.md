@@ -4,6 +4,7 @@
 
 [[BuildingFromSource]] : how to do a cmd-line Maven build of Passerelle.
 
+[[SettingUpYourWorkspace]] : for those who would like to contribute!
 
 # Links & References
 
