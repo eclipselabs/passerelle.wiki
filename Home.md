@@ -2,6 +2,8 @@
 
 [[RepositoryStructure]] : a short overview of the project structure in the Passerelle repository.
 
+[[BuildingFromSource]] : how to do a cmd-line Maven build of Passerelle.
+
 
 # Links & References
 
