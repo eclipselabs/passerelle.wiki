@@ -14,13 +14,13 @@ This document explains how to configure your own build.
 To get a working build configuration you need :
 * A [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [maven 3](http://maven.apache.org)
-* A SVN client, e.g. [TortoiseSVN](http://tortoisesvn.net/downloads.html)
+* A Git client
 
 In your maven settings (typically located in an .m2 folder in your user's home directory), you need to configure public read-access to iSencia's Nexus repository. Please contact us via the [Passerelle forum](https://groups.google.com/forum/#!forum/passerelle-forum) for more info.
 
 ## Procedure
 Once you've got everything set up, the approach is quite straightforward :
-* check out all sources from the trunk in one shot in your selected local directory
+* clone the passerelle repository locally (preferably from a fork)
 * find the project/directory `com.isencia.passerelle.parent` and open a command prompt in there
 * run `mvn clean package`
 * have some patience... while dependencies are downloaded, bundles get compiled, tests are executing and finally... the workbench packages are built...
